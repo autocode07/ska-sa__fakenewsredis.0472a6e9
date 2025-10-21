@@ -1406,8 +1406,7 @@ class FakeStrictRedis(object):
             return [(k, all_items[k]) for k in matches]
         return matches
 
-    def zrangebylex(self, name, min, max,
-                    start=None, num=None):
+    def zrangebylex(self, name, min, max, start=None, num=None):
         """
         Returns lexicographically ordered values
         from sorted set ``name`` between values ``min`` and ``max``.
@@ -1422,8 +1421,7 @@ class FakeStrictRedis(object):
         of the range is returned.
 
         """
-        return self._zrangebylex(name, min, max, start, num,
-                                 reverse=False)
+        return self._zrangebylex(name, min, max, start, num, reverse=False)
 
     def _zrangebylex(self, name, min, max, start, num, reverse):
         if (start is not None and num is None) or \
