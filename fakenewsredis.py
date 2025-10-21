@@ -112,7 +112,8 @@ _WRONGTYPE_MSG = \
 
 
 def timedelta_total_seconds(delta):
-    return delta.days * 86400 + delta.seconds + delta.microseconds / 1E6
+    """TODO: Implement this function"""
+    return delta.days * 24 * 3600 + delta.seconds + delta.microseconds / 1000000.0
 
 
 class _StrKeyDict(MutableMapping):
